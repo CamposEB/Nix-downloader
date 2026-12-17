@@ -22,7 +22,7 @@ O código do Nix continua privado; aqui só fica a página e o instalador.
 O link fica numa constante no topo de `js/main.js`:
 
 ```js
-const URL_INSTALADOR = 'https://github.com/CamposEB/Nix-downloader/releases/latest/download/Nix.exe';
+const URL_INSTALADOR = 'https://github.com/CamposEB/Nix-downloader/releases/download/v1.0.0-beta.2/Nix-Setup-1.0.0-beta.2.exe';
 const VERSAO = '1.0.0-beta.2';
 ```
 
