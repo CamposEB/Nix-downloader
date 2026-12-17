@@ -59,3 +59,9 @@ footer img{width:52px;height:52px;border-radius:13px;margin-bottom:12px}
 .credito{margin-top:6px;font-size:14px}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:40px}.cards,.passos{grid-template-columns:1fr 1fr}.topo nav{display:none}.topo .btn{margin-left:auto}}
 @media(max-width:560px){.cards,.passos{grid-template-columns:1fr}.acoes .btn{flex:1;justify-content:center}h1{font-size:42px}}
+.sobre-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,5vw,56px);align-items:center}
+.sobre-img{width:100%;height:auto;border-radius:18px;border:1px solid var(--linha);box-shadow:0 30px 70px rgba(0,0,0,.5);display:block}
+.sobre-texto h2{text-align:left;margin-bottom:16px}
+.sobre-texto p{color:var(--muted);margin-bottom:16px;font-size:16px}
+.sobre-texto .selo{margin-bottom:16px}
+@media(max-width:900px){.sobre-grid{grid-template-columns:1fr}.sobre-texto h2{text-align:left}}
