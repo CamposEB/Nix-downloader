@@ -1,0 +1,226 @@
+:root {
+  --fundo: #14171C;
+  --fundo-2: #1A1E25;
+  --fundo-3: #21262F;
+  --texto: #EDF1F7;
+  --texto-2: #A7B0BF;
+  --destaque: #4D8DFF;
+  --destaque-hover: #6BA1FF;
+  --borda: #2A303B;
+  --raio: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 480px at 50% -120px, rgba(77, 141, 255, .18), transparent 65%),
+    var(--fundo);
+  color: var(--texto);
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+a { color: var(--destaque); }
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--texto);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo svg { width: 36px; height: 36px; display: block; }
+
+.versao-topo {
+  color: var(--texto-2);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: .85rem;
+  white-space: nowrap;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.hero {
+  text-align: center;
+  padding: 56px 0 40px;
+}
+
+.selo {
+  display: inline-block;
+  margin: 0 0 18px;
+  padding: 6px 14px;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  color: var(--texto-2);
+  font-size: .9rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 12vw, 6rem);
+  line-height: 1;
+  letter-spacing: -.02em;
+}
+
+.frase {
+  margin: 14px 0 0;
+  font-size: clamp(1.2rem, 4vw, 1.7rem);
+  font-weight: 600;
+  color: var(--destaque);
+}
+
+.descricao {
+  max-width: 720px;
+  margin: 22px auto 0;
+  color: var(--texto-2);
+  font-size: 1.05rem;
+}
+
+.acoes { margin-top: 34px; }
+
+.botao-baixar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 0 34px;
+  border-radius: 14px;
+  background: var(--destaque);
+  color: #fff;
+  font-size: 1.12rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 12px 32px rgba(77, 141, 255, .35);
+  transition: background .15s ease, transform .15s ease;
+}
+
+.botao-baixar svg { width: 22px; height: 22px; flex: none; }
+.botao-baixar:hover { background: var(--destaque-hover); transform: translateY(-1px); }
+.botao-baixar:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+.botao-baixar-menor { min-height: 52px; font-size: 1.02rem; }
+
+.meta-download {
+  margin: 14px 0 0;
+  color: var(--texto-2);
+  font-size: .92rem;
+}
+
+.secao { padding: 34px 0 6px; }
+
+.secao h2, .cta-final h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.45rem, 4vw, 1.9rem);
+  letter-spacing: -.01em;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--fundo-2);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 22px;
+}
+
+.card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+.card p { margin: 0; color: var(--texto-2); }
+
+.passos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+  display: grid;
+  gap: 14px;
+}
+
+.passos li {
+  position: relative;
+  background: var(--fundo-2);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 20px 22px 20px 74px;
+  color: var(--texto-2);
+}
+
+.passos li::before {
+  counter-increment: passo;
+  content: counter(passo);
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--destaque);
+  color: #fff;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.passos strong { color: var(--texto); }
+.passos code {
+  background: var(--fundo-3);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  padding: 1px 6px;
+  color: var(--texto);
+}
+
+.cta-final {
+  text-align: center;
+  margin-top: 44px;
+  padding: 38px 22px;
+  background: var(--fundo-2);
+  border: 1px solid var(--borda);
+  border-radius: 20px;
+}
+
+footer {
+  border-top: 1px solid var(--borda);
+  padding: 24px 20px 34px;
+  text-align: center;
+  color: var(--texto-2);
+}
+
+footer a { font-weight: 600; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+@media (max-width: 680px) {
+  .hero { padding-top: 36px; }
+  .grade { grid-template-columns: 1fr; }
+  .botao-baixar { width: 100%; max-width: 420px; }
+  .passos li { padding: 18px 18px 18px 66px; }
+  .passos li::before { left: 16px; }
+}
