@@ -46,7 +46,8 @@ a { color: var(--destaque); }
   text-decoration: none;
 }
 
-.logo svg { width: 36px; height: 36px; display: block; }
+.logo-img { width: 40px; height: 40px; border-radius: 10px; display: block; }
+.hero-logo { width: 160px; height: 160px; border-radius: 32px; display: block; margin: 0 auto 26px; box-shadow: 0 24px 64px rgba(77,141,255,.28); }
 
 .versao-topo {
   color: var(--texto-2);
