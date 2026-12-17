@@ -95,3 +95,40 @@ footer{border-top:1px solid var(--borda);padding:40px 0}
 @media (min-width:861px) and (max-width:1020px){
   .cards{grid-template-columns:repeat(2,1fr)}
 }
+
+/* Ajustes mobile (print real no celular, 2026-12-16) */
+.topo-in{flex-wrap:nowrap}
+.marca{flex:none;white-space:nowrap}
+.marca img{width:34px;height:34px;object-fit:cover}
+.topo .btn-mini{flex:none;white-space:nowrap}
+.hero-icone{background:transparent;border:0;filter:drop-shadow(0 24px 48px rgba(0,0,0,.45))}
+.card-icone{width:48px;height:48px}
+.card-icone svg{width:26px;height:26px;flex:none}
+@media (max-width:900px){
+  .menu{display:none}
+  .topo-in{height:60px;gap:14px;justify-content:space-between}
+  .topo .btn-mini{margin-left:auto;padding:9px 20px}
+  .container{padding:0 20px}
+  .hero{padding:44px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-texto{width:100%;max-width:none}
+  .hero-texto .sub{max-width:none}
+  h1{font-size:2.35rem}
+  .hero-visual{order:-1;justify-content:flex-start}
+  .hero-icone{width:132px;height:132px}
+  .acoes{flex-direction:column;align-items:stretch}
+  .acoes .btn{width:100%}
+  .acoes .btn-secundario{padding:12px 20px;font-size:.98rem;background:transparent}
+  .secao{padding:52px 0}
+  .cards{grid-template-columns:1fr;gap:14px}
+  .card{padding:22px}
+  .passos{grid-template-columns:1fr;gap:26px}
+  .sobre-grid{grid-template-columns:1fr;gap:32px}
+  .sobre-texto p{max-width:none}
+  .rodape-in{flex-direction:column;align-items:flex-start;gap:10px}
+  .rodape-in .credito{margin-left:0}
+}
+@media (min-width:901px) and (max-width:1080px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-icone{width:min(340px,36vw)}
+}
